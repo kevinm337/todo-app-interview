@@ -1,7 +1,7 @@
 from copy import copy
 from uuid import UUID
 
-from lib.models import Todo, TodoWithChildren
+from .models import Todo, TodoWithChildren
 
 
 class TodoManager:

@@ -3,8 +3,8 @@ from uuid import UUID
 
 from fastapi import FastAPI
 
-from lib.todo_manager import TodoManager
-from lib.models import Todo, TodoWithChildren
+from .lib.todo_manager import TodoManager
+from .lib.models import Todo, TodoWithChildren
 
 app = FastAPI()
 manager = TodoManager()
